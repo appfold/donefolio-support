@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b110f">
+  <title>Donefolio Support</title>
+  <style>
+    :root { --ink:#eef0e9; --muted:#aeb7ad; --gold:#d7b66f; --sage:#74a58d; --night:#0b110f; --card:rgba(255,255,255,.055); }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:radial-gradient(circle at 84% -8%,#29473d 0,transparent 30%),radial-gradient(circle at -5% 28%,#5d4826 0,transparent 26%),var(--night); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Noto Sans",sans-serif; line-height:1.6; }
+    main { width:min(760px,calc(100% - 40px)); margin:0 auto; padding:72px 0 96px; }
+    .brand { color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.22em; }
+    h1 { margin:12px 0 8px; font-family:ui-serif,Georgia,serif; font-size:clamp(39px,8vw,64px); line-height:1.05; }
+    h2 { font-family:ui-serif,Georgia,serif; font-size:29px; margin:0 0 10px; }
+    p { color:var(--muted); margin:0; }
+    nav { display:flex; gap:10px; flex-wrap:wrap; margin:32px 0; }
+    nav a, .contact { border:1px solid rgba(255,255,255,.13); border-radius:999px; color:var(--ink); padding:8px 13px; text-decoration:none; font-size:14px; }
+    nav a:hover, .contact:hover { border-color:var(--gold); color:var(--gold); }
+    section { scroll-margin-top:24px; background:var(--card); border:1px solid rgba(255,255,255,.09); border-radius:28px; padding:26px; margin-top:16px; backdrop-filter:blur(16px); }
+    .contact { display:inline-flex; margin-top:17px; color:var(--gold); border-color:rgba(215,182,111,.45); }
+    .meta { font-size:13px; margin-top:34px; color:#7f8d82; }
+    select { float:right; color:var(--ink); background:#19221e; border:1px solid rgba(255,255,255,.13); border-radius:9px; padding:7px; }
+    @media (max-width:520px) { main { width:min(100% - 28px,760px); padding-top:46px; } section { padding:21px; border-radius:22px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <select id="language" aria-label="Language">
+      <option value="en">English</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="fr">Français</option><option value="it">Italiano</option><option value="es">Español</option>
+    </select>
+    <div class="brand">DONEFOLIO</div>
+    <h1 id="title">Support for a life well lived.</h1>
+    <p id="intro">Donefolio is a private archive for completed moments, milestones, memories, and places explored.</p>
+    <nav><a href="#support" id="support-link">Support</a><a href="#privacy" id="privacy-link">Privacy</a><a href="#terms" id="terms-link">Terms</a></nav>
+
+    <section id="support"><h2 id="support-title">Support & feedback</h2><p id="support-body">For help with a purchase, sync, restore, or archive export, include your Donefolio version and a short description of what happened.</p><a class="contact" id="contact" href="mailto:stillsum@proton.me">Contact support</a></section>
+    <section id="privacy"><h2 id="privacy-title">Privacy policy</h2><p id="privacy-body">Donefolio has no public profile, advertising network, or social feed. Your records, photos, places, and reflections stay on your device. When iCloud is available, Apple’s private iCloud database syncs them across your devices. Donefolio does not sell personal data or use it for advertising tracking.</p></section>
+    <section id="terms"><h2 id="terms-title">Terms of use</h2><p id="terms-body">You retain ownership of the records you create. Monthly and annual Pro plans renew automatically unless cancelled in Apple Account settings at least 24 hours before the current period ends. Lifetime Pro is a one-time, non-consumable purchase and can be restored with the Apple Account used for purchase.</p></section>
+    <p class="meta" id="updated">Last updated: replace with the public release date before publishing.</p>
+  </main>
+  <script>
+    const strings = {
+      en:{title:"Support for a life well lived.",intro:"Donefolio is a private archive for completed moments, milestones, memories, and places explored.",support:"Support",privacy:"Privacy",terms:"Terms",st:"Support & feedback",sb:"For help with a purchase, sync, restore, or archive export, include your Donefolio version and a short description of what happened.",contact:"Contact support",pt:"Privacy policy",pb:"Donefolio has no public profile, advertising network, or social feed. Your records, photos, places, and reflections stay on your device. When iCloud is available, Apple’s private iCloud database syncs them across your devices. Donefolio does not sell personal data or use it for advertising tracking.",tt:"Terms of use",tb:"You retain ownership of the records you create. Monthly and annual Pro plans renew automatically unless cancelled in Apple Account settings at least 24 hours before the current period ends. Lifetime Pro is a one-time, non-consumable purchase and can be restored with the Apple Account used for purchase."},
+      ja:{title:"人生の記録を、静かに支えます。",intro:"Donefolio は、完了した瞬間、節目、思い出、訪れた場所のためのプライベートなアーカイブです。",support:"サポート",privacy:"プライバシー",terms:"利用規約",st:"サポートとフィードバック",sb:"購入、同期、復元、アーカイブの書き出しについてサポートが必要な場合は、Donefolio のバージョンと発生した内容を簡単にお知らせください。",contact:"サポートに連絡",pt:"プライバシーポリシー",pb:"Donefolio には公開プロフィール、広告ネットワーク、ソーシャルフィードはありません。記録、写真、場所、振り返りは端末に保存されます。iCloud が利用できる場合、Apple のプライベート iCloud データベースがあなたのデバイス間で同期します。Donefolio は個人データを販売せず、広告トラッキングにも使用しません。",tt:"利用規約",tb:"作成した記録の所有権はあなたにあります。月額・年額の Pro プランは、現在の期間が終了する少なくとも 24 時間前までに Apple アカウント設定でキャンセルしない限り自動更新されます。永久 Pro は一回限りの非消耗型購入で、購入に使用した Apple アカウントで復元できます。"},
+      "zh-Hans":{title:"为认真生活的人，提供支持。",intro:"Donefolio 是记录完成时刻、里程碑、回忆与探索足迹的私人档案。",support:"支持",privacy:"隐私",terms:"条款",st:"支持与反馈",sb:"如需协助处理购买、同步、恢复或档案导出，请附上 Donefolio 版本和简短的问题说明。",contact:"联系支持",pt:"隐私政策",pb:"Donefolio 没有公开个人资料、广告网络或社交动态。你的记录、照片、地点与反思保存在设备上；iCloud 可用时，Apple 的私有 iCloud 数据库会在设备之间同步。Donefolio 不出售个人数据，也不会用于广告追踪。",tt:"使用条款",tb:"你保有自己创建记录的所有权。月度与年度 Pro 方案会自动续订，除非你在当前周期结束至少 24 小时前于 Apple 账户设置中取消。永久 Pro 是一次性非消耗型购买，可通过购买时使用的 Apple 账户恢复。"},
+      "zh-Hant":{title:"為認真生活的人，提供支援。",intro:"Donefolio 是記錄完成時刻、里程碑、回憶與探索足跡的私人檔案。",support:"支援",privacy:"隱私",terms:"條款",st:"支援與意見回饋",sb:"如需協助處理購買、同步、還原或檔案匯出，請附上 Donefolio 版本和簡短的問題說明。",contact:"聯絡支援",pt:"隱私權政策",pb:"Donefolio 沒有公開個人檔案、廣告網路或社群動態。你的記錄、照片、地點與反思儲存在裝置上；iCloud 可用時，Apple 的私有 iCloud 資料庫會在裝置之間同步。Donefolio 不出售個人資料，也不將其用於廣告追蹤。",tt:"使用條款",tb:"你保有自己建立記錄的所有權。月度與年度 Pro 方案會自動續訂，除非你在目前週期結束至少 24 小時前於 Apple 帳號設定中取消。永久 Pro 是一次性非消耗型購買，可透過購買時使用的 Apple 帳號還原。"},
+      fr:{title:"L’assistance d’une vie bien vécue.",intro:"Donefolio est une archive privée de vos moments accomplis, étapes, souvenirs et lieux explorés.",support:"Assistance",privacy:"Confidentialité",terms:"Conditions",st:"Assistance et avis",sb:"Pour obtenir de l’aide concernant un achat, la synchronisation, la restauration ou l’export, indiquez votre version de Donefolio et une brève description du problème.",contact:"Contacter l’assistance",pt:"Politique de confidentialité",pb:"Donefolio ne comporte ni profil public, ni réseau publicitaire, ni fil social. Vos entrées, photos, lieux et réflexions restent sur votre appareil. Lorsque iCloud est disponible, la base de données iCloud privée d’Apple les synchronise entre vos appareils. Donefolio ne vend pas vos données personnelles et ne les utilise pas pour le suivi publicitaire.",tt:"Conditions d’utilisation",tb:"Vous conservez la propriété des entrées que vous créez. Les abonnements Pro mensuels et annuels se renouvellent automatiquement, sauf annulation dans les réglages du compte Apple au moins 24 heures avant la fin de la période. Pro à vie est un achat unique non consommable qui peut être restauré avec le compte Apple utilisé pour l’achat."},
+      it:{title:"Supporto per una vita ben vissuta.",intro:"Donefolio è un archivio privato di momenti completati, traguardi, ricordi e luoghi esplorati.",support:"Assistenza",privacy:"Privacy",terms:"Termini",st:"Assistenza e feedback",sb:"Per ricevere aiuto con un acquisto, la sincronizzazione, il ripristino o l’esportazione, indica la versione di Donefolio e una breve descrizione di ciò che è successo.",contact:"Contatta l’assistenza",pt:"Informativa sulla privacy",pb:"Donefolio non contiene profili pubblici, reti pubblicitarie o feed social. Registrazioni, foto, luoghi e riflessioni restano sul tuo dispositivo. Quando iCloud è disponibile, il database iCloud privato di Apple li sincronizza tra i tuoi dispositivi. Donefolio non vende dati personali e non li usa per il tracciamento pubblicitario.",tt:"Termini di utilizzo",tb:"Mantieni la proprietà delle registrazioni create. I piani Pro mensili e annuali si rinnovano automaticamente salvo annullamento nelle impostazioni dell’account Apple almeno 24 ore prima della fine del periodo. Pro permanente è un acquisto unico non consumabile e può essere ripristinato con l’account Apple usato per l’acquisto."},
+      es:{title:"Soporte para una vida bien vivida.",intro:"Donefolio es un archivo privado de momentos completados, hitos, recuerdos y lugares explorados.",support:"Soporte",privacy:"Privacidad",terms:"Términos",st:"Soporte y comentarios",sb:"Para obtener ayuda con una compra, sincronización, restauración o exportación, incluye la versión de Donefolio y una breve descripción de lo ocurrido.",contact:"Contactar con soporte",pt:"Política de privacidad",pb:"Donefolio no tiene perfil público, red publicitaria ni feed social. Tus registros, fotos, lugares y reflexiones permanecen en tu dispositivo. Cuando iCloud está disponible, la base de datos privada de iCloud de Apple los sincroniza entre tus dispositivos. Donefolio no vende datos personales ni los usa para seguimiento publicitario.",tt:"Términos de uso",tb:"Conservas la propiedad de los registros que creas. Los planes Pro mensuales y anuales se renuevan automáticamente, salvo que los canceles en los ajustes de tu cuenta de Apple al menos 24 horas antes de que termine el periodo. Pro de por vida es una compra única no consumible y puede restaurarse con la cuenta de Apple usada para comprarla."}
+    };
+    const byId = id => document.getElementById(id);
+    function render(language) {
+      const t = strings[language] || strings.en; document.documentElement.lang = language;
+      byId('title').textContent=t.title; byId('intro').textContent=t.intro;
+      byId('support-link').textContent=t.support; byId('privacy-link').textContent=t.privacy; byId('terms-link').textContent=t.terms;
+      byId('support-title').textContent=t.st; byId('support-body').textContent=t.sb; byId('contact').textContent=t.contact;
+      byId('privacy-title').textContent=t.pt; byId('privacy-body').textContent=t.pb; byId('terms-title').textContent=t.tt; byId('terms-body').textContent=t.tb;
+    }
+    const selector=byId('language'); selector.value=navigator.language.startsWith('zh-TW')||navigator.language.startsWith('zh-HK')?'zh-Hant':strings[navigator.language] ? navigator.language : navigator.language.slice(0,2);
+    render(selector.value); selector.addEventListener('change',e=>render(e.target.value));
+  </script>
+</body>
+</html>
